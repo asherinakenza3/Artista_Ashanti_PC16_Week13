@@ -40,16 +40,13 @@ class LoginScreen extends StatelessWidget {
       body: SafeArea(
         child: SingleChildScrollView(
           child: Padding(
-            padding: const EdgeInsets.all(24.0),
+            padding: const EdgeInsets.all(24),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.center,
               children: [
                 const SizedBox(height: 25),
-
                 const AppLogo(),
-
                 const SizedBox(height: 25),
-
                 const Text(
                   'Welcome Back!',
                   style: TextStyle(
@@ -58,35 +55,27 @@ class LoginScreen extends StatelessWidget {
                     color: Colors.indigo,
                   ),
                 ),
-
                 const SizedBox(height: 8),
-
                 const Text(
                   'Please sign in to continue.',
                   style: TextStyle(fontSize: 15, color: Colors.grey),
                 ),
-
                 const SizedBox(height: 35),
-
                 const LoginInputField(
                   label: 'Email or Username',
                   icon: Icons.person_outline,
                 ),
-
                 const SizedBox(height: 18),
-
                 const LoginInputField(
                   label: 'Password',
                   icon: Icons.lock_outline,
                   isPassword: true,
                 ),
-
                 const SizedBox(height: 12),
-
                 Row(
                   mainAxisAlignment: MainAxisAlignment.end,
                   children: [
-                    Text(
+                    const Text(
                       'Forgot Password?',
                       style: TextStyle(
                         color: Colors.indigo,
@@ -95,9 +84,7 @@ class LoginScreen extends StatelessWidget {
                     ),
                   ],
                 ),
-
                 const SizedBox(height: 28),
-
                 Container(
                   width: double.infinity,
                   height: 52,
@@ -115,9 +102,7 @@ class LoginScreen extends StatelessWidget {
                     ),
                   ),
                 ),
-
                 const SizedBox(height: 25),
-
                 Row(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
@@ -125,7 +110,7 @@ class LoginScreen extends StatelessWidget {
                       "Don't have an account? ",
                       style: TextStyle(color: Colors.black87, fontSize: 14),
                     ),
-                    Text(
+                    const Text(
                       'Sign Up',
                       style: TextStyle(
                         color: Colors.indigo,
